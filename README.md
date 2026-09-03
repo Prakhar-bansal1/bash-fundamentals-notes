@@ -1,2 +1,3 @@
-# bash-fundamentals-notes
-Notes and exercises from learning Bash.
+# Bash Fundamentals
+
+Notes from learning Bash: variables, conditionals, loops, exit codes.
